@@ -14,3 +14,13 @@ target_compile_features(implicit_heat_diagnostics PRIVATE cxx_std_17)
 target_compile_definitions(implicit_heat_diagnostics PRIVATE HEAT_DIAGNOSTICS)
 target_link_libraries(implicit_heat_diagnostics PRIVATE MPI::MPI_CXX)
 target_compile_options(implicit_heat_diagnostics PRIVATE -Wall -Wextra)
+
+add_executable(implicit_heat_3d src/3d/main.cpp)
+target_compile_features(implicit_heat_3d PRIVATE cxx_std_17)
+target_link_libraries(implicit_heat_3d PRIVATE MPI::MPI_CXX)
+target_compile_options(implicit_heat_3d PRIVATE -Wall -Wextra)
+
+add_executable(test_stencil3d tests/test_stencil3d.cpp)
+target_compile_features(test_stencil3d PRIVATE cxx_std_17)
+target_link_libraries(test_stencil3d PRIVATE MPI::MPI_CXX)
+target_compile_options(test_stencil3d PRIVATE -Wall -Wextra)

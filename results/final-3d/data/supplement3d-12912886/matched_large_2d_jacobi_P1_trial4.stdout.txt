@@ -1,0 +1,10 @@
+
+======================   ALLOCATED NODES   ======================
+    ccc0391: slots=32 max_slots=0 slots_inuse=0 state=UP
+	Flags: DAEMON_LAUNCHED:LOCATION_VERIFIED:SLOTS_GIVEN
+	aliases: ccc0391.campuscluster.illinois.edu,ccc0391
+    ccc0392: slots=32 max_slots=0 slots_inuse=0 state=UP
+	Flags: SLOTS_GIVEN
+	aliases: NONE
+=================================================================
+{"status":"ok","solver":"jacobi","init":"gaussian","N":1024,"P":1,"cart_dims":[1,1],"alpha":1,"r":2,"h":0.00097560975609756097,"dt":1.9036287923854848e-06,"tol":1e-08,"max_iter":10000,"jacobi_check_every":10,"steps_requested":5,"steps_completed":5,"warmup_steps":1,"trial":4,"iteration_total":450,"halo_count":455,"allreduce_count":60,"residual_checks":55,"residual_rel_max":7.8783161559609499e-09,"solve_total_s":1.0099429230000001,"compute_s":1.0092777279999978,"halo_s":0.00020346799999970688,"reduction_s":4.8923000000533623e-05,"other_s":0.00041280400000193174,"critical_ranks":[0,0,0,0,0],"hostname_by_rank":["ccc0391.campuscluster.illinois.edu"]}

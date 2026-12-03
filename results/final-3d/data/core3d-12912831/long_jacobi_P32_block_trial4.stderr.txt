@@ -1,0 +1,72 @@
+[ccc0391.campuscluster.illinois.edu:1120660] mca: base: component_find: searching NULL for ras components
+[ccc0391.campuscluster.illinois.edu:1120660] mca: base: find_dyn_components: checking NULL for ras components
+[ccc0391.campuscluster.illinois.edu:1120660] pmix:mca: base: components_register: registering framework ras components
+[ccc0391.campuscluster.illinois.edu:1120660] pmix:mca: base: components_register: found loaded component simulator
+[ccc0391.campuscluster.illinois.edu:1120660] pmix:mca: base: components_register: component simulator register function successful
+[ccc0391.campuscluster.illinois.edu:1120660] pmix:mca: base: components_register: found loaded component testrm
+[ccc0391.campuscluster.illinois.edu:1120660] pmix:mca: base: components_register: component testrm register function successful
+[ccc0391.campuscluster.illinois.edu:1120660] pmix:mca: base: components_register: found loaded component pbs
+[ccc0391.campuscluster.illinois.edu:1120660] pmix:mca: base: components_register: component pbs register function successful
+[ccc0391.campuscluster.illinois.edu:1120660] pmix:mca: base: components_register: found loaded component slurm
+[ccc0391.campuscluster.illinois.edu:1120660] pmix:mca: base: components_register: component slurm register function successful
+[ccc0391.campuscluster.illinois.edu:1120660] mca: base: components_open: opening ras components
+[ccc0391.campuscluster.illinois.edu:1120660] mca: base: components_open: found loaded component simulator
+[ccc0391.campuscluster.illinois.edu:1120660] mca: base: components_open: found loaded component testrm
+[ccc0391.campuscluster.illinois.edu:1120660] mca: base: components_open: found loaded component pbs
+[ccc0391.campuscluster.illinois.edu:1120660] mca: base: components_open: component pbs open function successful
+[ccc0391.campuscluster.illinois.edu:1120660] mca: base: components_open: found loaded component slurm
+[ccc0391.campuscluster.illinois.edu:1120660] mca: base: components_open: component slurm open function successful
+[ccc0391.campuscluster.illinois.edu:1120660] mca:base:select: Auto-selecting ras components
+[ccc0391.campuscluster.illinois.edu:1120660] mca:base:select:(  ras) Querying component [simulator]
+[ccc0391.campuscluster.illinois.edu:1120660] mca:base:select:(  ras) Querying component [testrm]
+[ccc0391.campuscluster.illinois.edu:1120660] mca:base:select:(  ras) Querying component [pbs]
+[ccc0391.campuscluster.illinois.edu:1120660] mca:base:select:(  ras) Querying component [slurm]
+[ccc0391.campuscluster.illinois.edu:1120660] [prterun-ccc0391-1120660@0,0] ras:slurm: available for selection
+[ccc0391.campuscluster.illinois.edu:1120660] mca:base:select:(  ras) Query of component [slurm] set priority to 50
+[ccc0391.campuscluster.illinois.edu:1120660] mca:base:select:(  ras) Selected component [slurm]
+[ccc0391.campuscluster.illinois.edu:1120660] mca: base: close: unloading component simulator
+[ccc0391.campuscluster.illinois.edu:1120660] mca: base: close: unloading component testrm
+[ccc0391.campuscluster.illinois.edu:1120660] mca: base: close: unloading component pbs
+[ccc0391.campuscluster.illinois.edu:1120660] [prterun-ccc0391-1120660@0,0] ras:base:allocate
+[ccc0391.campuscluster.illinois.edu:1120660] [prterun-ccc0391-1120660@0,0] ras:slurm:allocate:discover: checking nodelist: ccc[0391-0392]
+[ccc0391.campuscluster.illinois.edu:1120660] [prterun-ccc0391-1120660@0,0] ras:slurm:allocate:discover: parse range 0391-0392 (2)
+[ccc0391.campuscluster.illinois.edu:1120660] [prterun-ccc0391-1120660@0,0] ras:slurm:allocate:discover: adding node ccc0391 (32 slots)
+[ccc0391.campuscluster.illinois.edu:1120660] [prterun-ccc0391-1120660@0,0] ras:slurm:allocate:discover: adding node ccc0392 (32 slots)
+[ccc0391.campuscluster.illinois.edu:1120660] [prterun-ccc0391-1120660@0,0] ras:slurm:allocate: success
+[ccc0391.campuscluster.illinois.edu:1120660] [prterun-ccc0391-1120660@0,0] ras:base:node_insert inserting 2 nodes
+[ccc0391.campuscluster.illinois.edu:1120660] [prterun-ccc0391-1120660@0,0] ras:base:node_insert updating HNP [ccc0391] info to 32 slots
+[ccc0391.campuscluster.illinois.edu:1120660] [prterun-ccc0391-1120660@0,0] ras:base:node_insert node ccc0392 slots 32
+[ccc0391.campuscluster.illinois.edu:1120660] [prterun-ccc0391-1120660@0,0] ras:base:allocate
+[ccc0391.campuscluster.illinois.edu:1120660] [prterun-ccc0391-1120660@0,0] ras:base:allocate allocation already read
+[ccc0391.campuscluster.illinois.edu:1120660] Rank 0 bound to package[0][core:0]
+[ccc0391.campuscluster.illinois.edu:1120660] Rank 1 bound to package[0][core:1]
+[ccc0391.campuscluster.illinois.edu:1120660] Rank 2 bound to package[0][core:2]
+[ccc0391.campuscluster.illinois.edu:1120660] Rank 3 bound to package[0][core:3]
+[ccc0391.campuscluster.illinois.edu:1120660] Rank 4 bound to package[0][core:4]
+[ccc0391.campuscluster.illinois.edu:1120660] Rank 5 bound to package[0][core:5]
+[ccc0391.campuscluster.illinois.edu:1120660] Rank 6 bound to package[0][core:6]
+[ccc0391.campuscluster.illinois.edu:1120660] Rank 7 bound to package[0][core:7]
+[ccc0391.campuscluster.illinois.edu:1120660] Rank 8 bound to package[0][core:8]
+[ccc0391.campuscluster.illinois.edu:1120660] Rank 9 bound to package[0][core:9]
+[ccc0391.campuscluster.illinois.edu:1120660] Rank 10 bound to package[0][core:10]
+[ccc0391.campuscluster.illinois.edu:1120660] Rank 11 bound to package[0][core:11]
+[ccc0391.campuscluster.illinois.edu:1120660] Rank 12 bound to package[0][core:12]
+[ccc0391.campuscluster.illinois.edu:1120660] Rank 13 bound to package[0][core:13]
+[ccc0391.campuscluster.illinois.edu:1120660] Rank 14 bound to package[0][core:14]
+[ccc0391.campuscluster.illinois.edu:1120660] Rank 15 bound to package[0][core:15]
+[ccc0392.campuscluster.illinois.edu:889244] Rank 16 bound to package[0][core:0]
+[ccc0392.campuscluster.illinois.edu:889244] Rank 17 bound to package[0][core:1]
+[ccc0392.campuscluster.illinois.edu:889244] Rank 20 bound to package[0][core:4]
+[ccc0392.campuscluster.illinois.edu:889244] Rank 21 bound to package[0][core:5]
+[ccc0392.campuscluster.illinois.edu:889244] Rank 19 bound to package[0][core:3]
+[ccc0392.campuscluster.illinois.edu:889244] Rank 24 bound to package[0][core:8]
+[ccc0392.campuscluster.illinois.edu:889244] Rank 23 bound to package[0][core:7]
+[ccc0392.campuscluster.illinois.edu:889244] Rank 25 bound to package[0][core:9]
+[ccc0392.campuscluster.illinois.edu:889244] Rank 22 bound to package[0][core:6]
+[ccc0392.campuscluster.illinois.edu:889244] Rank 18 bound to package[0][core:2]
+[ccc0392.campuscluster.illinois.edu:889244] Rank 26 bound to package[0][core:10]
+[ccc0392.campuscluster.illinois.edu:889244] Rank 27 bound to package[0][core:11]
+[ccc0392.campuscluster.illinois.edu:889244] Rank 28 bound to package[0][core:12]
+[ccc0392.campuscluster.illinois.edu:889244] Rank 29 bound to package[0][core:13]
+[ccc0392.campuscluster.illinois.edu:889244] Rank 30 bound to package[0][core:14]
+[ccc0392.campuscluster.illinois.edu:889244] Rank 31 bound to package[0][core:15]

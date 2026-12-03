@@ -1,0 +1,36 @@
+{
+  "core_valid_records": 390,
+  "core_expected": 390,
+  "supplement_valid_records": 150,
+  "supplement_expected": 150,
+  "max_core_true_residual": 9.796910620745122e-09,
+  "max_supplement_true_residual": 9.994433528023312e-09,
+  "core_job_ids": [
+    "12912831"
+  ],
+  "supplement_job_ids": [
+    "12912886"
+  ],
+  "hashes": {
+    "core_source": [
+      "40975ff5b1e6e373897c72b186a52cadc345ff5f22e4a57a6503c682d2cfc5dc"
+    ],
+    "core_header": [
+      "d68ec99d7244afa62c25b8693cb97ee56804583b5264990df5087d214b3aa8a9"
+    ],
+    "core_binary": [
+      "e4b2cf6ef796484af134a347a2ea6238095c5b9178b3153f2bf352f67b64b203"
+    ],
+    "supplement_2d_binary": [
+      "fcfb9b85ae3abaf05c00f32e3a7dc7bd423e1cfbdd9b3dd48ac8a5f631f3537d"
+    ],
+    "supplement_3d_binary": [
+      "e4b2cf6ef796484af134a347a2ea6238095c5b9178b3153f2bf352f67b64b203"
+    ]
+  },
+  "errors": [],
+  "limits": [
+    "Result verification does not independently recompute full benchmark fields, which were not saved.",
+    "Tests, true residuals and instrumented per-rank timers do not measure pure network time."
+  ]
+}

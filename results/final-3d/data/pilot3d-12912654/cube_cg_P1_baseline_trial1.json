@@ -1,0 +1,250 @@
+{
+  "status": "ok",
+  "solver": "cg",
+  "init": "gaussian",
+  "N": [
+    128,
+    128,
+    128
+  ],
+  "P": 1,
+  "cart_dims": [
+    1,
+    1,
+    1
+  ],
+  "h": [
+    0.01,
+    0.01,
+    0.01
+  ],
+  "coefficients": [
+    2,
+    2,
+    2
+  ],
+  "alpha": 1,
+  "dt": 0.0002,
+  "tol": 1e-08,
+  "max_iter": 10000,
+  "jacobi_check_every": 10,
+  "steps_requested": 5,
+  "steps_completed": 5,
+  "physical_final_time": 0.001,
+  "warmup_steps": 1,
+  "trial": 1,
+  "iteration_total": 99,
+  "halo_count": 104,
+  "allreduce_count": 208,
+  "residual_checks": 104,
+  "residual_rel_max": 8.687916504138283e-09,
+  "solve_total_s": 0.9953564340000001,
+  "compute_s": 0.9950678390000012,
+  "halo_s": 3.9842000000400724e-05,
+  "reduction_s": 0.0001201009999990954,
+  "other_s": 0.00012865199999945176,
+  "full_run_wall_s": 1.036779446,
+  "step_timings": [
+    {
+      "step": 1,
+      "critical_rank": 0,
+      "total_s": 0.18065872300000008,
+      "compute_s": 0.18061304799999972,
+      "halo_s": 6.86999999999216e-06,
+      "reduction_s": 1.788299999999632e-05,
+      "verification_s": 0.0061778419999999334,
+      "updates": 18,
+      "breakdown": false,
+      "recursive_residual": 8.57975856023855e-09,
+      "true_residual": 8.579758607461749e-09,
+      "rank_timings": [
+        [
+          0.18065872300000008,
+          0.18061304799999972,
+          6.86999999999216e-06,
+          1.788299999999632e-05,
+          0.0061778419999999334
+        ]
+      ]
+    },
+    {
+      "step": 2,
+      "critical_rank": 0,
+      "total_s": 0.219312976,
+      "compute_s": 0.21926024299999924,
+      "halo_s": 8.898999999562562e-06,
+      "reduction_s": 2.0581999999769174e-05,
+      "verification_s": 0.006172351999999992,
+      "updates": 22,
+      "breakdown": false,
+      "recursive_residual": 7.752195555138948e-09,
+      "true_residual": 7.752195546840341e-09,
+      "rank_timings": [
+        [
+          0.219312976,
+          0.21926024299999924,
+          8.898999999562562e-06,
+          2.0581999999769174e-05,
+          0.006172351999999992
+        ]
+      ]
+    },
+    {
+      "step": 3,
+      "critical_rank": 0,
+      "total_s": 0.209886091,
+      "compute_s": 0.20983441800000058,
+      "halo_s": 8.195000000266184e-06,
+      "reduction_s": 1.9727000000191453e-05,
+      "verification_s": 0.0061888029999999095,
+      "updates": 21,
+      "breakdown": false,
+      "recursive_residual": 6.576656483328922e-09,
+      "true_residual": 6.576656486580536e-09,
+      "rank_timings": [
+        [
+          0.209886091,
+          0.20983441800000058,
+          8.195000000266184e-06,
+          1.9727000000191453e-05,
+          0.0061888029999999095
+        ]
+      ]
+    },
+    {
+      "step": 4,
+      "critical_rank": 0,
+      "total_s": 0.19066415699999995,
+      "compute_s": 0.1906134140000002,
+      "halo_s": 6.251000000068174e-06,
+      "reduction_s": 1.7504999999307103e-05,
+      "verification_s": 0.0061770309999999995,
+      "updates": 19,
+      "breakdown": false,
+      "recursive_residual": 8.687916502948293e-09,
+      "true_residual": 8.687916504138283e-09,
+      "rank_timings": [
+        [
+          0.19066415699999995,
+          0.1906134140000002,
+          6.251000000068174e-06,
+          1.7504999999307103e-05,
+          0.0061770309999999995
+        ]
+      ]
+    },
+    {
+      "step": 5,
+      "critical_rank": 0,
+      "total_s": 0.19483448700000006,
+      "compute_s": 0.19474671600000137,
+      "halo_s": 9.627000000511643e-06,
+      "reduction_s": 4.4403999999831356e-05,
+      "verification_s": 0.007471068999999941,
+      "updates": 19,
+      "breakdown": false,
+      "recursive_residual": 6.725844919452391e-09,
+      "true_residual": 6.725844926221387e-09,
+      "rank_timings": [
+        [
+          0.19483448700000006,
+          0.19474671600000137,
+          9.627000000511643e-06,
+          4.4403999999831356e-05,
+          0.007471068999999941
+        ]
+      ]
+    }
+  ],
+  "ranks": [
+    {
+      "rank": 0,
+      "host": "ccc0391.campuscluster.illinois.edu",
+      "coord": [
+        0,
+        0,
+        0
+      ],
+      "local": [
+        128,
+        128,
+        128
+      ],
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "neighbors": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  ],
+  "run_id": "cube_cg_P1_baseline_trial1",
+  "study": "shape_layout",
+  "mode": "pilot",
+  "shape": "cube",
+  "layout": "baseline",
+  "planned_N": [
+    128,
+    128,
+    128
+  ],
+  "planned_P": 1,
+  "planned_dims": [
+    1,
+    1,
+    1
+  ],
+  "seed": 598,
+  "order": 3,
+  "job_id": "12912654",
+  "timestamp_utc": "2026-12-02T22:43:15.668132+00:00",
+  "source_sha256": "40975ff5b1e6e373897c72b186a52cadc345ff5f22e4a57a6503c682d2cfc5dc",
+  "header_sha256": "d68ec99d7244afa62c25b8693cb97ee56804583b5264990df5087d214b3aa8a9",
+  "binary_sha256": "e4b2cf6ef796484af134a347a2ea6238095c5b9178b3153f2bf352f67b64b203",
+  "command": [
+    "mpirun",
+    "--bind-to",
+    "core",
+    "--report-bindings",
+    "--map-by",
+    "core",
+    "-np",
+    "1",
+    "/u/sv53/implicit-heat-3d-20261202-c/build/implicit_heat_3d",
+    "--Nx",
+    "128",
+    "--Ny",
+    "128",
+    "--Nz",
+    "128",
+    "--px",
+    "1",
+    "--py",
+    "1",
+    "--pz",
+    "1",
+    "--h",
+    ".01",
+    "--r",
+    "2",
+    "--alpha",
+    "1",
+    "--solver",
+    "cg",
+    "--tol",
+    "1e-8",
+    "--steps",
+    "5",
+    "--warmup-steps",
+    "1",
+    "--trial",
+    "1"
+  ]
+}

@@ -1,0 +1,114 @@
+-- The CXX compiler identification is GNU 11.5.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found MPI_CXX: /sw/apps/mpi/openmpi/5.0.1/gcc/13.3.0/lib/libmpi.so (found version "3.1")
+-- Found MPI: TRUE (found version "3.1")
+-- Configuring done (1.3s)
+-- Generating done (0.2s)
+-- Build files have been written to: /u/sv53/implicit-heat-3d-20261202-c/build
+[ 20%] Building CXX object CMakeFiles/test_stencil.dir/tests/test_stencil.cpp.o
+[ 20%] Building CXX object CMakeFiles/implicit_heat.dir/src/main.cpp.o
+[ 30%] Linking CXX executable implicit_heat
+[ 30%] Built target implicit_heat
+[ 40%] Building CXX object CMakeFiles/implicit_heat_diagnostics.dir/src/main.cpp.o
+[ 50%] Linking CXX executable test_stencil
+[ 50%] Built target test_stencil
+[ 60%] Building CXX object CMakeFiles/implicit_heat_3d.dir/src/3d/main.cpp.o
+/u/sv53/implicit-heat-3d-20261202-c/src/3d/main.cpp: In function ‘int main(int, char**)’:
+/u/sv53/implicit-heat-3d-20261202-c/src/3d/main.cpp:182:17: warning: this ‘if’ clause does not guard... [-Wmisleading-indentation]
+  182 |                 if(s) out<<','; int c=critical[s]; auto &v=all_times[s]; auto &m=steps[s];
+      |                 ^~
+/u/sv53/implicit-heat-3d-20261202-c/src/3d/main.cpp:182:33: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the ‘if’
+  182 |                 if(s) out<<','; int c=critical[s]; auto &v=all_times[s]; auto &m=steps[s];
+      |                                 ^~~
+/u/sv53/implicit-heat-3d-20261202-c/src/3d/main.cpp:193:17: warning: this ‘if’ clause does not guard... [-Wmisleading-indentation]
+  193 |                 if(rank) out<<','; const int *m=metadata.data()+15*rank;
+      |                 ^~
+/u/sv53/implicit-heat-3d-20261202-c/src/3d/main.cpp:193:36: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the ‘if’
+  193 |                 if(rank) out<<','; const int *m=metadata.data()+15*rank;
+      |                                    ^~~~~
+[ 70%] Linking CXX executable implicit_heat_diagnostics
+[ 70%] Built target implicit_heat_diagnostics
+[ 80%] Building CXX object CMakeFiles/test_stencil3d.dir/tests/test_stencil3d.cpp.o
+[ 90%] Linking CXX executable implicit_heat_3d
+[ 90%] Built target implicit_heat_3d
+[100%] Linking CXX executable test_stencil3d
+[100%] Built target test_stencil3d
+d68ec99d7244afa62c25b8693cb97ee56804583b5264990df5087d214b3aa8a9  src/3d/heat3d.hpp
+40975ff5b1e6e373897c72b186a52cadc345ff5f22e4a57a6503c682d2cfc5dc  src/3d/main.cpp
+d1cf84e571334b5a2df463204b68fbca849b432b865a3b558794ba6024db1173  tests/test_stencil3d.cpp
+d39fc5df8bcaf5dd8b2f1d74cd54675aadb47aafece4fb96922bb7aea90f024c  tests/test_integration3d.py
+e4b2cf6ef796484af134a347a2ea6238095c5b9178b3153f2bf352f67b64b203  build/implicit_heat_3d
+======================   ALLOCATED NODES   ======================
+    ccc0398: slots=8 max_slots=0 slots_inuse=0 state=UP
+	Flags: DAEMON_LAUNCHED:LOCATION_VERIFIED:SLOTS_GIVEN
+	aliases: ccc0398.campuscluster.illinois.edu,ccc0398
+=================================================================
+PASS 3D stencil layout 1x1x1
+======================   ALLOCATED NODES   ======================
+    ccc0398: slots=8 max_slots=0 slots_inuse=0 state=UP
+	Flags: DAEMON_LAUNCHED:LOCATION_VERIFIED:SLOTS_GIVEN
+	aliases: ccc0398.campuscluster.illinois.edu,ccc0398
+=================================================================
+PASS 3D stencil layout 2x1x1
+======================   ALLOCATED NODES   ======================
+    ccc0398: slots=8 max_slots=0 slots_inuse=0 state=UP
+	Flags: DAEMON_LAUNCHED:LOCATION_VERIFIED:SLOTS_GIVEN
+	aliases: ccc0398.campuscluster.illinois.edu,ccc0398
+=================================================================
+PASS 3D stencil layout 1x2x1
+======================   ALLOCATED NODES   ======================
+    ccc0398: slots=8 max_slots=0 slots_inuse=0 state=UP
+	Flags: DAEMON_LAUNCHED:LOCATION_VERIFIED:SLOTS_GIVEN
+	aliases: ccc0398.campuscluster.illinois.edu,ccc0398
+=================================================================
+PASS 3D stencil layout 1x1x2
+======================   ALLOCATED NODES   ======================
+    ccc0398: slots=8 max_slots=0 slots_inuse=0 state=UP
+	Flags: DAEMON_LAUNCHED:LOCATION_VERIFIED:SLOTS_GIVEN
+	aliases: ccc0398.campuscluster.illinois.edu,ccc0398
+=================================================================
+PASS 3D stencil layout 2x2x1
+======================   ALLOCATED NODES   ======================
+    ccc0398: slots=8 max_slots=0 slots_inuse=0 state=UP
+	Flags: DAEMON_LAUNCHED:LOCATION_VERIFIED:SLOTS_GIVEN
+	aliases: ccc0398.campuscluster.illinois.edu,ccc0398
+=================================================================
+PASS 3D stencil layout 2x1x2
+======================   ALLOCATED NODES   ======================
+    ccc0398: slots=8 max_slots=0 slots_inuse=0 state=UP
+	Flags: DAEMON_LAUNCHED:LOCATION_VERIFIED:SLOTS_GIVEN
+	aliases: ccc0398.campuscluster.illinois.edu,ccc0398
+=================================================================
+PASS 3D stencil layout 1x2x2
+======================   ALLOCATED NODES   ======================
+    ccc0398: slots=8 max_slots=0 slots_inuse=0 state=UP
+	Flags: DAEMON_LAUNCHED:LOCATION_VERIFIED:SLOTS_GIVEN
+	aliases: ccc0398.campuscluster.illinois.edu,ccc0398
+=================================================================
+PASS 3D stencil layout 2x2x2
+PASS jacobi serial, residual, partition, timing (1, 1, 1)
+PASS jacobi serial, residual, partition, timing (2, 1, 1)
+PASS jacobi serial, residual, partition, timing (1, 2, 1)
+PASS jacobi serial, residual, partition, timing (1, 1, 2)
+PASS jacobi serial, residual, partition, timing (2, 2, 2)
+PASS jacobi single-cell, zero, initial convergence, cap
+PASS jacobi unequal-spacing discrete analytic
+PASS jacobi fixed-time refinement [0.03837182315865998, 0.00860993053823002, 0.0020085992809818895]
+PASS jacobi positive and nonincreasing peaks [0.43390840246172035, 0.09694308881362965, 0.02973320585712525, 0.009933428505019718]
+PASS cg serial, residual, partition, timing (1, 1, 1)
+PASS cg serial, residual, partition, timing (2, 1, 1)
+PASS cg serial, residual, partition, timing (1, 2, 1)
+PASS cg serial, residual, partition, timing (1, 1, 2)
+PASS cg serial, residual, partition, timing (2, 2, 2)
+PASS cg single-cell, zero, initial convergence, cap
+PASS cg unequal-spacing discrete analytic
+PASS cg fixed-time refinement [0.03837182315857896, 0.008609930538034802, 0.0020085992790983592]
+PASS cg positive and nonincreasing peaks [0.43390840246172035, 0.09694308880707998, 0.029733205850978463, 0.009933428503026745]
+PASS CG recursive/true mismatch rejected 1e-15 3.5648139545383564e-16 1.526107735395133e-15
+PASS central slice initial/final
+PASS invalid arguments
+All 3D integration tests passed.
